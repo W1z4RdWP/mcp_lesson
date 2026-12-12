@@ -1,4 +1,4 @@
-from mcp.server import MCPServer
+from mcp.server.fastmcp import FastMCP
 
-mcp = MCPServer("My server")
+mcp = FastMCP("My server")
 

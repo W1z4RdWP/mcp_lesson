@@ -16,7 +16,7 @@ async def demo_tools():
 
     agent = create_agent(llm, tools)
 
-    query = "Создай список дел с ключом 'learn' и добавь в него задачи: 'Сделать домашнее задание' и 'Выучить стих'"
+    query = "Все правильно сделал, я это и имел в виду. Но исправь один момент: в полях title все предложения с заглавной буквы начинаться должны"
     print(f"Запрос пользователя: {query}\n")
 
     async for chunk in agent.astream({"messages": [{"role": "user", "content": query}]}):

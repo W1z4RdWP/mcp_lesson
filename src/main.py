@@ -1,4 +1,4 @@
-# from src.primitive import prompts, resources, tools
+from src.primitive import prompts, resources, tools
 from src.server import mcp
 
 if __name__ == '__main__':
